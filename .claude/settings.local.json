@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/yegginakalyan/Downloads/**)",
+      "Read(//private/tmp/claude-501/**)",
+      "Bash(npm -v)",
+      "Read(//Users/yegginakalyan/softwares/**)",
+      "Bash(npx --yes create-next-app@latest sitesnap --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)"
+    ]
+  }
+}
