@@ -5,7 +5,14 @@
       "Read(//private/tmp/claude-501/**)",
       "Bash(npm -v)",
       "Read(//Users/yegginakalyan/softwares/**)",
-      "Bash(npx --yes create-next-app@latest sitesnap --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)"
+      "Bash(npx --yes create-next-app@latest sitesnap --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(npm install *)",
+      "mcp__310c1aff-e74f-4aef-b6e4-e4e137ab51e7__models_explore",
+      "mcp__310c1aff-e74f-4aef-b6e4-e4e137ab51e7__generate_image",
+      "Bash(npx tsc *)",
+      "Bash(npm uninstall *)",
+      "Bash(npm run *)",
+      "Bash(sips -g pixelWidth -g pixelHeight src/components/ui/logo.png)"
     ]
   }
 }
